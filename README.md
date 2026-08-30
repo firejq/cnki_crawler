@@ -1,3 +1,5 @@
+
+
 # Cnki Crawler
 
 ## Destination URL
@@ -9,3 +11,5 @@ According to the author's information, scrape information about all the papers o
 ## Usage
 
 Output Result: cnki_crawler/result/result.xlsx
+
+Requires `phantomjs.exe` in the current working directory.
